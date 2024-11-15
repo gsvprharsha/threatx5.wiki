@@ -1,4 +1,4 @@
-# Contribution Guide for Threat X5 🚀
+# Contribution Guide for Threat X5 
 
 Thank you for your interest in contributing to **Threat X5**! Whether you're a developer, web designer, writer, or cybersecurity expert, we value your help in making this platform better. Here’s a breakdown of how you can contribute.
 
@@ -6,7 +6,7 @@ Thank you for your interest in contributing to **Threat X5**! Whether you're a d
 
 ## How You Can Help
 
-### 1. Code Contributions 💻
+### 1. Code Contributions 
 Devs, we need your skills to make Threat X5 a better platform!
 
 - **Improving Features**: Help build new functionalities or optimize existing ones.
@@ -20,7 +20,7 @@ To get started:
 
 ---
 
-### 2. Web Design Contributions 🎨
+### 2. Web Design Contributions 
 Web designers, your eye for aesthetics and usability can improve our platform’s look and feel.
 
 - **UI Improvements**: Suggest and implement UI changes to enhance the user experience.
@@ -34,7 +34,7 @@ To get started:
 
 ---
 
-### 3. Documentation Contributions 📚
+### 3. Documentation Contributions 
 Clear documentation is essential for a successful project, and we welcome anyone who can help make Threat X5 easier to understand.
 
 - **Update Documentation**: Clarify sections, correct errors, or add new content where needed.
@@ -48,7 +48,7 @@ To get started:
 
 ---
 
-### 4. Adding New APTs and Threats 🛡️
+### 4. Adding New APTs and Threats 
 Cybersecurity experts, your knowledge is invaluable in expanding our threat library.
 
 - **APT Submissions**: Add Advanced Persistent Threats (APTs) following our standardized template.
